@@ -1,0 +1,4 @@
+pollution type 
+air
+water
+noise
